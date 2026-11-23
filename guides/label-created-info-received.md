@@ -29,6 +29,30 @@ Not necessarily. The status often names the company that **will** deliver the pa
 - Ask one question: *"Has it been handed to the carrier, and is there an acceptance receipt?"* The carrier cannot help with a parcel it has not received.
 - If you bought on a marketplace, note the buyer-protection deadline.
 
+## Measured: this is where the silence actually happens (Nov 2026)
+
+A common worry is that a gap in the middle of a journey means the parcel is lost. On a
+China-to-US dedicated line measured on the 24hTrack platform in November 2026, the opposite
+is true, and the pattern is sharp enough to act on:
+
+- **Almost every gap of three days or more sits on the very first line** — the
+  "information received" / label scan, before the parcel has physically moved.
+- **Once the parcel really starts moving, four in five consecutive scans land within about a
+  day of each other.** On that lane a completed history carries a median of roughly 18 scans.
+
+So the shape to expect is: a quiet opening, then a steady drumbeat.
+
+**What that means for you:**
+
+| What you see | How worried to be |
+|---|---|
+| Stuck on "information received" for several days | Normal. The seller made a label; nobody has picked the parcel up yet. Ask the **seller**, not the carrier. |
+| Moving, then silent for 2-4 days after an airport or customs scan | Usually a flight leg or a customs queue — neither produces scans while it is happening. |
+| Silent for well over a week *after* it has cleared customs and reached a local facility | This is the unusual one. Worth chasing. |
+
+The practical rule: a long silence at the **start** is about the sender; a long silence at the
+**end** is about the carrier.
+
 ## FAQ
 
 **Is "Label Created" a sign of a scam?** No. It is the normal first step for nearly every parcel.
