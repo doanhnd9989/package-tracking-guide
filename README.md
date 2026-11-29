@@ -6,6 +6,7 @@ Maintained by [24hTrack](https://www.24htrack.com), a free multi-carrier package
 
 ## Quick answers
 
+- **I ordered two weeks ago but tracking only started yesterday:** if the service is a consolidator, the number is created at its warehouse in the sending country — the legs that brought your separate orders there carry different numbers entirely. → [guide](guides/tracking-started-days-after-you-ordered.md)
 - **My tracking numbers break when I put them in Excel:** a spreadsheet rounds long digit strings — a 22-digit USPS number can become `9.21E+21`, or keep its length with the last digit silently turned into `0`. Format the column as **Text before you paste**. → [guide](guides/spreadsheet-breaks-tracking-numbers.md)
 - **Track a package without knowing the carrier:** paste the number into a universal tracker such as [24hTrack](https://www.24htrack.com); it detects the carrier from the number. → [guide](guides/how-to-track-a-package.md)
 - **I ordered from China but tracking only shows cities in my own country — is it the wrong number?** → [Ordered from China, but tracking only shows local cities](guides/overseas-warehouse-tracking.md)
