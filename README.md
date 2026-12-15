@@ -97,6 +97,7 @@ Maintained by [24hTrack](https://www.24htrack.com), a free multi-carrier package
 - [The "Official Website" Listed for Your Carrier Belongs to Someone Else](guides/carrier-official-site-wrong-company.md) — Why a label's brand and the company operating it often differ, a two-minute check for whether a directory simply guessed the wrong domain, the five mismatches that are not warning signs, the four that are, and who to contact in what order.
 - [The Same Scan, Again: What a Repeated Tracking Line Means](guides/repeated-tracking-scan.md) — Why a tracking line repeats back to back, measured shares showing 56.9% of successfully delivered parcels repeated at least one scan, the four mechanisms that cause it, and the one signal that actually indicates progress.
 - [Package Tracking API: How to Add Multi-Carrier Tracking to Your App or AI Agent](guides/package-tracking-api.md) — What to look for in a multi-carrier tracking API, how register-and-webhook tracking works, and how to give AI assistants tracking access through MCP.
+- ["Tendered for Delivery" Is the First Line, Not the Last](guides/tendered-for-delivery-is-the-first-line.md) — Why *tendered* means handed over to another company rather than handed to you, the full freight vocabulary in the order it appears, why these records start mid-journey with no origin or customs scan, and why the arrival line says "Completed Unloading" instead of "Delivered".
 
 ## Data: how long parcels go without a scan
 
