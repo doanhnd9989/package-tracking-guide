@@ -28,7 +28,7 @@ Practical rule: **read line one as a receipt, and the first movement line as a p
 
 ## The second surprise: a national label often ends abroad
 
-On records carrying one European carrier's German label, only about **a fifth** finished in Germany. Italy came up more often than Germany did, and single records closed in France, Spain, Ireland, Poland, Belgium, Luxembourg, Greece, Croatia, Romania, the Netherlands, Lithuania, Czechia and Austria.
+On records carrying one European carrier's German label, only about **a quarter** finished in Germany. Italy came up more often than Germany did, accounting for close to a third, and single records closed in France, Spain, Ireland, Poland, Belgium, Luxembourg, Greece, Croatia, Romania, the Netherlands, Lithuania, Czechia and Austria.
 
 That is not misrouting. Large European parcel brands are groups of national companies: one books the shipment, another delivers it. The label names where it was **booked**, not where it is going.
 
