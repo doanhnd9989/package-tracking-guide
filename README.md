@@ -182,6 +182,7 @@ Maintained by [24hTrack](https://www.24htrack.com), a free multi-carrier package
 - **Web:** [www.24htrack.com](https://www.24htrack.com) — free tracking, no account; free account saves 140 packages with alerts and free Google Sheets sync.
 - **API:** REST API with webhooks — [docs](https://www.24htrack.com/api).
 - **AI agents:** MCP server [`24htrack-mcp`](https://www.npmjs.com/package/24htrack-mcp) for Claude, Cursor and other MCP clients.
+- **The carrier's own site says "no results" but my number is right:** a big carrier often runs a *second* tracking page for its cross-border e-commerce service, and a number issued there is unknown to the main one. FedEx International Connect, for example, is tracked at `fictracking.fedex.com` — and its search box admits it also accepts a "carrier local tracking number", i.e. a local company finishes the delivery. → [One carrier, two tracking sites](guides/one-carrier-two-tracking-sites.md)
 
 ## License
 
